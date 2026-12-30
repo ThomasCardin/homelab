@@ -16,8 +16,8 @@ spec:
         releaseName: immich
         valueFiles:
           - $values/kubernetes/apps/immich/helm/values.yaml
-      repoURL: https://immich-app.github.io/immich-charts
-      targetRevision: 0.13.0
+      repoURL: ghcr.io/immich-app/immich-charts
+      targetRevision: 0.14.0
     - repoURL: https://github.com/ThomasCardin/homelab.git
       targetRevision: HEAD
       ref: values
