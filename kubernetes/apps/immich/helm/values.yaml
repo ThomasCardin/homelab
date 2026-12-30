@@ -94,5 +94,5 @@ machine-learning:
       enabled: true
       size: 10Gi
       type: persistentVolumeClaim
-      accessMode: ReadWriteMany
+      accessMode: ReadWriteOnce
       storageClass: hdd-ceph-block
